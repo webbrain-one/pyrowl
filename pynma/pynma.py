@@ -65,7 +65,7 @@ takes 2 optional arguments:
 
     def developerkey(self, developerkey):
         "Sets the developer key (and check it has the good length)"
-        if type(developerkey) == str and len(developerkey) == 48:
+        if type(developerkey) == str and len(developerkey) == 40:
             self._developerkey = developerkey
 
     def push(self, application="", event="", description="", url="", contenttype=None, priority=0, batch_mode=False, html=False):
